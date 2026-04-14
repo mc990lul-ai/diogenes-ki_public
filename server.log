@@ -1,0 +1,20 @@
+INFO:     Started server process [15340]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57562 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54262 - "GET /hermes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54262 - "GET /static/hermes.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54262 - "POST /api/start-game HTTP/1.1" 200 OK
+[Diogenes] Modell geladen — Epoch 55 auf cpu
+[Fake] raw: Über die Nachahmung als Grundprinzip der Kunst.
+Der Mensch i…
+INFO:     127.0.0.1:54262 - "POST /api/answer HTTP/1.1" 200 OK
+[Fake] raw: Über den Begriff der Freiheit in der europäischen Philosophi…
+INFO:     127.0.0.1:50458 - "POST /api/answer HTTP/1.1" 200 OK
+[Fake] raw: Über das Wesen der Freundschaft und ihre Bedeutung für das g…
+INFO:     127.0.0.1:50458 - "POST /api/answer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53336 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49818 - "GET /amphitheater HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49818 - "GET /static/amphitheater.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61240 - "POST /api/chat/stream HTTP/1.1" 200 OK

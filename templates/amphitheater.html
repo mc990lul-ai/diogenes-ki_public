@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Besuch im Amphitheater{% endblock %}
+
+{% block content %}
+<div class="amphi-wrap">
+  <h2 class="page-title">Besuch im Amphitheater</h2>
+  <p class="page-sub">Ein Gespräch mit Sokrates — Diogenes lauscht aus der Ecke.</p>
+
+  <div class="chat-container">
+    <div class="chat-messages" id="chat-messages">
+      <div class="msg msg-sokrates">
+        <div class="msg-avatar">Σ</div>
+        <div class="msg-bubble">
+          Sei gegrüßt, Fremder. Was bewegt dich, heute das Amphitheater aufzusuchen?
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-input-row">
+      <textarea
+        id="chat-input"
+        class="chat-input"
+        placeholder="Deine Worte an Sokrates…"
+        rows="2"
+      ></textarea>
+      <button id="btn-send" class="btn btn-send">Senden</button>
+    </div>
+    <p class="chat-hint">↵ Enter sendet · Shift+Enter = neue Zeile</p>
+  </div>
+
+  <button id="btn-reset" class="btn btn-ghost btn-sm">Gespräch neu beginnen</button>
+</div>
+
+<!-- Diogenes speech bubble (anchored to logo corner) -->
+<div id="diogenes-bubble" class="diogenes-bubble hidden">
+  <div class="bubble-text" id="bubble-text"></div>
+  <div class="bubble-tail"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/amphitheater.js"></script>
+{% endblock %}

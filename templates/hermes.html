@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Die Prüfung des Hermes{% endblock %}
+
+{% block content %}
+<div class="hermes-wrap">
+  <h2 class="page-title">Die Prüfung des Hermes</h2>
+  <p class="page-sub">Erkennst du echte Philosophen-Weisheit – oder fällst du auf die Maschine herein?</p>
+
+  <!-- Start screen -->
+  <div id="start-screen">
+    <button id="btn-start" class="btn btn-primary btn-lg">Prüfung beginnen</button>
+  </div>
+
+  <!-- Loading screen -->
+  <div id="loading-screen" class="hidden">
+    <div class="loader-wrap">
+      <div class="loader"></div>
+      <p class="loader-text">Hermes bereitet die Prüfung vor…</p>
+    </div>
+  </div>
+
+  <!-- Quiz screen -->
+  <div id="quiz-screen" class="hidden">
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+    <p class="round-label" id="round-label">Runde 1 von 5</p>
+
+    <div class="quote-card">
+      <p class="quote-text" id="quote-text"></p>
+      <p class="quote-attr" id="quote-attr"></p>
+    </div>
+
+    <div id="feedback-area"></div>
+
+    <div class="answer-buttons" id="answer-buttons">
+      <button id="btn-real" class="btn btn-truth">
+        <span>Wahrheit</span>
+        <small>echtes Zitat</small>
+      </button>
+      <button id="btn-fake" class="btn btn-trug">
+        <span>Trug</span>
+        <small>KI-Erfindung</small>
+      </button>
+    </div>
+
+    <button id="btn-next" class="btn btn-next hidden">Weiter →</button>
+  </div>
+
+  <!-- Result screen -->
+  <div id="result-screen" class="hidden">
+    <div class="result-card">
+      <p class="result-label">Prüfung beendet</p>
+      <p class="result-score" id="result-score"></p>
+      <p class="result-name"  id="result-name"></p>
+      <p class="result-desc"  id="result-desc"></p>
+      <button id="btn-restart" class="btn btn-primary" style="margin-top:2rem">Nochmals wagen</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/hermes.js"></script>
+{% endblock %}
